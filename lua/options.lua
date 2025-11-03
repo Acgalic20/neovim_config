@@ -12,3 +12,6 @@ vim.opt.shiftwidth = 4
 
 -- Activar el portapapeles del sistema
 vim.opt.clipboard = "unnamedplus"
+
+-- Mostrar errores en la linea
+vim.diagnostic.config({virtual_text = true})
